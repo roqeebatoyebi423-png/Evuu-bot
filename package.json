@@ -1,0 +1,19 @@
+{
+  "name": "evil-bot-v2",
+  "version": "1.0.0",
+  "description": "Weaponized WhatsApp-Telegram Bridge",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "whatsapp-web.js": "latest",
+    "telegraf": "latest",
+    "qrcode-terminal": "latest",
+    "express": "latest",
+    "puppeteer": "latest"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}
